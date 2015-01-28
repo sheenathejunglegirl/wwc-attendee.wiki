@@ -11,17 +11,25 @@ npm --version
 ```
 npm install -g bower
 ```
-### Clone project repository and checkout empty project
-**step-0** 
+### Setup initial project structure
+**step-0**
+Make a parent directory so that bower dependencies are contained within the wwc-attendee project. 
+```
+mkdir wwc-attendee
+cd wwc-attendee
+```
+Clone the project and checkout step-0
 ```
 git clone https://github.com/sheenathejunglegirl/wwc-attendee.git
-cd wwc-attendee.git
-
+cd wwc-attendee
 git checkout step-0
 ```
-
+### Install dependencies
+```
+bower install
+```
 ### Verify checkout
 ```
 python -m SimpleHTTPServer
 ```
-Open browser to <http://localhost:8000> and you should see "Welcome to Polymer"
+Open browser to <http://localhost:8000/wwc-attendee/> and you should see a wwc-attendee page with a component summary.
