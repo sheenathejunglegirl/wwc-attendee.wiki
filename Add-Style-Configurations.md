@@ -1,6 +1,6 @@
 # Git
 ```
-git checkout step-2
+$ git checkout step-2
 ```
 # Pass params in demo.html
 Add additional wwc-attendee tags in the body with different names passed in.
@@ -19,16 +19,17 @@ Add additional wwc-attendee tags in the body with different names passed in.
   <wwc-attendee lastName="Smith" color="#eb1460"></wwc-attendee>
 </section>
 ```
-# Add name bindings to wwc-attendee.html
+# Add color bindings to wwc-attendee.html
 Replace the polymer-element with one including the color attributes.
 ```
-<polymer-element name='wwc-attendee' attributes='firstName lastName backgroundColor color'>  
+<polymer-element name="wwc-attendee" attributes="firstName lastName backgroundColor color">  
 ```
 # Add styling to the icon id
-Add functionality to set the icon background and font color inside the ready function.
+Add style bindings to the icon element
 ```
-this.$.icon.style.backgroundColor = this.backgroundColor;
-this.$.icon.style.color = this.color;
+<paper-shadow id="icon" style="color:{{color}}; background:{{backgroundColor}}" z="3" layout horizontal center center-justified></paper-shadow>
 ```
 # Verify
 You should now see 6 additional circles with variations in font and background colors on the demo page.
+
+Next [[Add Tooltip]]
