@@ -35,9 +35,12 @@ function getInitials(firstName, lastName) {
 # Add text styling
 Add the following css to the #icon block
 ```
-font-family: sans-serif;
-font-size: 20px;
-color: #fff; 
+#icon {
+  ...
+  color: #fff;
+  font-family: sans-serif;
+  font-size: 20px;
+} 
 ```
 # Use Polymer layout flags
 Center the text by replacing the paper-shadow tags with the following
@@ -46,3 +49,5 @@ Center the text by replacing the paper-shadow tags with the following
 ```
 # Verify
 You should now see 3 black circles with the appropriate initials on the demo page.
+
+Next [[Add Style Configurations]]
