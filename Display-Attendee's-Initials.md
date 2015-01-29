@@ -1,6 +1,6 @@
 # Git
 ```
-git checkout step-1
+$ git checkout step-1
 ```
 # Pass params in demo.html
 Add additional wwc-attendee tags in the body with different names passed in.
@@ -15,14 +15,14 @@ Add additional wwc-attendee tags in the body with different names passed in.
 # Add name bindings to wwc-attendee.html
 Replace the polymer-element with one including the firstName and lastName attributes.
 ```
-<polymer-element name='wwc-attendee' attributes='firstName lastName'>   
+<polymer-element name="wwc-attendee" attributes="firstName lastName">   
 ```
 # Add initials to the icons HTML
 Add functionality to calculate and set the attendee's initials based on the names inside the ready function.
 ```
 this.$.icon.innerHTML = getInitials(this.firstName, this.lastName);
 function getInitials(firstName, lastName) {     
-  var initials = '';                      
+  var initials = "";                      
   if(firstName) {                         
     initials += firstName.charAt(0);
   }                                       
