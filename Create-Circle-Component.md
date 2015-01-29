@@ -1,6 +1,6 @@
 # Git
 ```
-git checkout step-1
+git checkout step-0
 ```
 # Add div  
 Replace attendee placeholder with a div with an id for styling.
