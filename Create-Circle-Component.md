@@ -23,7 +23,7 @@ You should now see a black circle on the demo page
 # Add paper-shadow dependency
 Add the following import link after the polymer.html import.
 ```
-<link rel='import' href='../paper-shadow/paper-shadow.html'/>  
+<link rel="import" href="../paper-shadow/paper-shadow.html"/>  
 ```
 # Use paper-shadow
 Switch out div tags for paper-shadow tags.
@@ -31,6 +31,6 @@ Switch out div tags for paper-shadow tags.
 <paper-shadow id="icon" z="3"></paper-shadow>
 ```
 # Verify
-You should now see a black circle with a shadow on the demo page
+You should now see a black circle with a shadow on the demo page.
 
 Next [[Display Attendee's Initials]]
