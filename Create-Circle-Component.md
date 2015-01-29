@@ -1,6 +1,6 @@
 # Git
 ```
-git checkout step-0
+$ git checkout step-0
 ```
 # Add div  
 Replace attendee placeholder with a div with an id for styling.
@@ -10,11 +10,12 @@ Replace attendee placeholder with a div with an id for styling.
 # Style div as circle
 Add styling inside after the open template tag
 ```
-#icon {                                                 
-  width: 60px;                                    
-  height: 60px;                                   
+#icon {                                                                                  
   background: #000;                               
-  border-radius: 30px;                            
+  border-radius: 30px;     
+
+  width: 60px;                                    
+  height: 60px;                         
 } 
 ```
 # Verify
@@ -31,3 +32,5 @@ Switch out div tags for paper-shadow tags.
 ```
 # Verify
 You should now see a black circle with a shadow on the demo page
+
+Next [[Display Attendee's Initials]]
