@@ -33,3 +33,5 @@ $ bower install
 $ python -m SimpleHTTPServer
 ```
 Open browser to <http://localhost:8000/wwc-attendee/> and you should see a wwc-attendee page with a component summary.
+
+Next [[Create Circle Component]]
