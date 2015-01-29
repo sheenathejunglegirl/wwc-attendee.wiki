@@ -2,3 +2,5 @@
 Perform [[Initial Setup]]
 
 1. [[Create Circle Component]]
+2. [[Display Attendee's Initials]]
+3. [[Add Style Configurations]]
